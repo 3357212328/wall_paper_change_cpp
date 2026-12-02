@@ -49,7 +49,7 @@ public:
     void setMinimizeToTrayOnClose(bool minimize);
 
     double memoryUsageMB() const { return m_memoryUsageMB; }
-    QString appVersion() const { return QStringLiteral("1.0.6"); }
+    QString appVersion() const { return QStringLiteral("1.0.7"); }
 
     Q_INVOKABLE void showMainWindow();
     Q_INVOKABLE void hideToTray(bool showBalloonIfFirst = true);

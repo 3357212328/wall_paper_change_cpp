@@ -359,14 +359,18 @@ Flickable {
                     sourceSize: Qt.size(80, 80)
                     Layout.preferredWidth: 44
                     Layout.preferredHeight: 44
+                    Layout.alignment: Qt.AlignVCenter
                     smooth: true
                     mipmap: true
                 }
 
                 ColumnLayout {
                     Layout.fillWidth: true
+                    Layout.alignment: Qt.AlignVCenter
                     spacing: 2
                     Text {
+                        Layout.fillWidth: true
+                        elide: Text.ElideRight
                         text: "AuraPaper 光影壁纸  v" + appController.appVersion
                         color: Theme.textPrimary
                         font.family: Theme.fontFamily
@@ -374,6 +378,8 @@ Flickable {
                         font.weight: Font.Bold
                     }
                     Text {
+                        Layout.fillWidth: true
+                        elide: Text.ElideRight
                         text: "C++20 · Qt Quick 6.8 · Windows IDesktopWallpaper COM & WinRT LockScreen API"
                         color: Theme.textMuted
                         font.family: Theme.fontFamily
@@ -382,6 +388,7 @@ Flickable {
                 }
 
                 AccentButton {
+                    Layout.alignment: Qt.AlignVCenter
                     text: "完全退出程序"
                     variant: "danger"
                     buttonHeight: 34

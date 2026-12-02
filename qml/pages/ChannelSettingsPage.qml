@@ -79,7 +79,7 @@ Item {
         id: pageScroll
         anchors.fill: parent
         contentWidth: width
-        contentHeight: pageCol.implicitHeight + 30
+        contentHeight: pageCol.implicitHeight + 32
         clip: true
         boundsBehavior: Flickable.StopAtBounds
 
@@ -99,6 +99,7 @@ Item {
 
             // Top Split: Left Preview + Right Settings Panel
             RowLayout {
+                id: topSplit
                 Layout.fillWidth: true
                 spacing: 16
 
@@ -457,7 +458,7 @@ Item {
             // Bottom Section: Interactive Virtualized Wallpaper Gallery
             CardContainer {
                 Layout.fillWidth: true
-                Layout.preferredHeight: 335
+                Layout.preferredHeight: Math.max(335, pageScroll.height - topSplit.implicitHeight - 48)
 
                 ColumnLayout {
                     anchors.fill: parent
